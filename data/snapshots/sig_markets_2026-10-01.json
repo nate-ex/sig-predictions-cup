@@ -1,0 +1,6405 @@
+{
+ "fetched_via": "/tournaments/midterm-elections/markets",
+ "tournament_id": "bda92870-621e-47b0-bc3c-3602c5c26f55",
+ "markets": [
+  {
+   "id": "388",
+   "title": "Will the Republican Party win the Rhode Island Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-18T22:32:17.996Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1077",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "387",
+   "title": "Will the Democratic Party win the Rhode Island Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-18T22:32:17.108Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1076",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "386",
+   "title": "Will the Republican Party win the Delaware Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-18T22:32:16.184Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1075",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "385",
+   "title": "Will the Republican Party win the Rhode Island Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-18T22:32:15.282Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1074",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "384",
+   "title": "Will the Democratic Party win the Rhode Island Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-18T22:32:14.246Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1073",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "383",
+   "title": "Will the Democratic Party win the Oklahoma Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:58:03.576Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1072",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "382",
+   "title": "Will the Republican Party win the New Hampshire Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:58:02.589Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1071",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "381",
+   "title": "Will the Democratic Party win the New Hampshire Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:58:01.605Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1070",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "380",
+   "title": "Will the Republican Party win the Massachusetts Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:58:00.620Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1069",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "379",
+   "title": "Will the Democratic Party win the Massachusetts Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:59.633Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1068",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "378",
+   "title": "Will the Republican Party win the Alaska Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:58.650Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1067",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "377",
+   "title": "Will the Democratic Party win the Alaska Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:57.667Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1066",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "376",
+   "title": "Will the Republican Party win the NH-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:56.686Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1065",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "375",
+   "title": "Will the Democratic Party win the NH-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:55.704Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1064",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "374",
+   "title": "Will the Republican Party win the Oklahoma Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:54.708Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1063",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "373",
+   "title": "Will the Republican Party win the New Hampshire Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:53.722Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1062",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "372",
+   "title": "Will the Democratic Party win the New Hampshire Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:52.750Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1061",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "371",
+   "title": "Will the Republican Party win the Massachusetts Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:51.794Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1060",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "370",
+   "title": "Will the Democratic Party win the Massachusetts Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:50.825Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1059",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "369",
+   "title": "Will the Republican Party win the Alaska Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:49.824Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1058",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "368",
+   "title": "Will the Democratic Party win the Alaska Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-09-10T02:57:48.717Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1057",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "366",
+   "title": "Will the Republican Party win the Wyoming Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:58:46.683Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1055",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "365",
+   "title": "Will the Democratic Party win the Wyoming Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:58:45.640Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1054",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "364",
+   "title": "Will the Republican Party win the Virginia Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:58:42.343Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1053",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "363",
+   "title": "Will the Republican Party win the Tennessee Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:58:37.864Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1052",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "362",
+   "title": "Will the Democratic Party win the Tennessee Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:58:36.757Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1051",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "361",
+   "title": "Will the Republican Party win the Minnesota Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:58:09.477Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1050",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "360",
+   "title": "Will the Democratic Party win the Minnesota Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:58:08.462Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1049",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "359",
+   "title": "Will the Republican Party win the Michigan Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:58:07.332Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1048",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "358",
+   "title": "Will the Democratic Party win the Michigan Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:58:06.307Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1047",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "357",
+   "title": "Will the Republican Party win the Kansas Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:57.511Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1046",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "356",
+   "title": "Will the Democratic Party win the Kansas Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:56.153Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1045",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "355",
+   "title": "Will the Republican Party win the Florida Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:42.680Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1044",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "354",
+   "title": "Will the Democratic Party win the Florida Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:41.728Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1043",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "353",
+   "title": "Will the Democratic Party win the Delaware Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:40.479Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1042",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "352",
+   "title": "Will the Republican Party win the WI-03 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:31.804Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1041",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "351",
+   "title": "Will the Democratic Party win the WI-03 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:30.839Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1040",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "350",
+   "title": "Will the Republican Party win the WI-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:29.868Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1039",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "349",
+   "title": "Will the Democratic Party win the WI-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:28.918Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1038",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "348",
+   "title": "Will the Republican Party win the WA-03 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:27.896Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1037",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "347",
+   "title": "Will the Democratic Party win the WA-03 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:26.887Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1036",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "346",
+   "title": "Will the Republican Party win the VA-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:25.886Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1035",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "345",
+   "title": "Will the Republican Party win the VA-05 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:23.737Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1034",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "344",
+   "title": "Will the Democratic Party win the VA-05 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:22.733Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1033",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "343",
+   "title": "Will the Democratic Party win the VA-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:20.623Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1032",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "342",
+   "title": "Will the Democratic Party win the VA-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:18.337Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1031",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "341",
+   "title": "Will the Republican Party win the TN-05 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:08.174Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1030",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "340",
+   "title": "Will the Democratic Party win the TN-05 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:57:07.161Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1029",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "339",
+   "title": "Will the Republican Party win the MN-05 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:42.608Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1028",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "338",
+   "title": "Will the Democratic Party win the MN-05 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:41.609Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1027",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "337",
+   "title": "Will the Republican Party win the MN-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:40.618Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1026",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "336",
+   "title": "Will the Democratic Party win the MN-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:39.663Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1025",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "335",
+   "title": "Will the Republican Party win the MN-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:38.466Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1024",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "334",
+   "title": "Will the Democratic Party win the MN-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:36.889Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1023",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "333",
+   "title": "Will the Republican Party win the MI-10 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:35.870Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1022",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "332",
+   "title": "Will the Democratic Party win the MI-10 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:34.776Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1021",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "331",
+   "title": "Will the Republican Party win the MI-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:33.764Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1020",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "330",
+   "title": "Will the Democratic Party win the MI-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:32.623Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1019",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "329",
+   "title": "Will the Republican Party win the FL-22 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:19.762Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1018",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "328",
+   "title": "Will the Democratic Party win the FL-22 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:18.579Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1017",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "327",
+   "title": "Will the Republican Party win the FL-20 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:17.505Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1016",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "326",
+   "title": "Will the Democratic Party win the FL-20 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:16.562Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1015",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "325",
+   "title": "Will the Republican Party win the FL-16 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:15.387Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1014",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "324",
+   "title": "Will the Democratic Party win the FL-16 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:14.255Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1013",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "323",
+   "title": "Will the Democratic Party win the FL-13 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:10.005Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1012",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "322",
+   "title": "Will the Republican Party win the FL-09 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:08.750Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1011",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "321",
+   "title": "Will the Republican Party win the FL-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:06.345Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1010",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "320",
+   "title": "Will the Democratic Party win the FL-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:56:05.402Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1009",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "319",
+   "title": "Will the Republican Party win the AL-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:46.843Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1008",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "318",
+   "title": "Will the Democratic Party win the AL-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:45.776Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1007",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "317",
+   "title": "Will the Republican Party win the Wyoming Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:42.922Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1006",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "316",
+   "title": "Will the Democratic Party win the Wyoming Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:41.911Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1005",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "315",
+   "title": "Will the Republican Party win the Wisconsin Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:40.726Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1004",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "314",
+   "title": "Will the Democratic Party win the Wisconsin Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:39.719Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1003",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "313",
+   "title": "Will the Republican Party win the Vermont Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:38.793Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1002",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "312",
+   "title": "Will the Democratic Party win the Vermont Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:37.225Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1001",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "311",
+   "title": "Will the Republican Party win the Tennessee Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:34.044Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "1000",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "310",
+   "title": "Will the Democratic Party win the Tennessee Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:33.116Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "999",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "309",
+   "title": "Will the Republican Party win the South Dakota Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:32.136Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "998",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "308",
+   "title": "Will the Republican Party win the Minnesota Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:09.791Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "997",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "307",
+   "title": "Will the Democratic Party win the Minnesota Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:08.859Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "996",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "306",
+   "title": "Will the Republican Party win the Michigan Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:07.955Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "995",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "305",
+   "title": "Will the Democratic Party win the Michigan Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:06.920Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "994",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "304",
+   "title": "Will the Republican Party win the Kansas Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:55:00.773Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "993",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "303",
+   "title": "Will the Democratic Party win the Kansas Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:54:59.736Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "992",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "302",
+   "title": "Will the Republican Party win the Hawaii Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:54:51.839Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "991",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "301",
+   "title": "Will the Democratic Party win the Hawaii Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:54:50.902Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "990",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "300",
+   "title": "Will the Republican Party win the Florida Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:54:47.644Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "989",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "299",
+   "title": "Will the Democratic Party win the Florida Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:54:46.650Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "988",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "298",
+   "title": "Will the Democratic Party win the Connecticut Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:54:44.216Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "987",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "297",
+   "title": "Will the Republican Party win the West Virginia Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:19.206Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "986",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "296",
+   "title": "Will the Democratic Party win the West Virginia Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:18.278Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "985",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "295",
+   "title": "Will the Democratic Party win the Virginia Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:16.989Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "984",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "294",
+   "title": "Will the Republican Party win the Texas Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:16.048Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "983",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "293",
+   "title": "Will the Democratic Party win the Texas Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:15.022Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "982",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "292",
+   "title": "Will the Republican Party win the South Dakota Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:13.465Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "981",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "291",
+   "title": "Will the Democratic Party win the South Dakota Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:12.522Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "980",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "290",
+   "title": "Will the Republican Party win the South Carolina Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:11.577Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "979",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "289",
+   "title": "Will the Democratic Party win the South Carolina Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:10.632Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "978",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "288",
+   "title": "Will the Republican Party win the Oregon Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:09.156Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "977",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "287",
+   "title": "Will the Democratic Party win the Oregon Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:08.197Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "976",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "286",
+   "title": "Will the Republican Party win the Oklahoma Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:07.257Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "975",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "285",
+   "title": "Will the Republican Party win the New Mexico Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:06.063Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "974",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "284",
+   "title": "Will the Democratic Party win the New Mexico Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:05.079Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "973",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "283",
+   "title": "Will the Republican Party win the New Jersey Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:04.116Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "972",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "282",
+   "title": "Will the Democratic Party win the New Jersey Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:03.167Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "971",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "281",
+   "title": "Will the Republican Party win the Nebraska Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:01.645Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "970",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "280",
+   "title": "Will the Independent Party win the Nebraska Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:42:00.621Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "969",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "279",
+   "title": "Will the Democratic Party win the Nebraska Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:59.570Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "968",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "278",
+   "title": "Will the Republican Party win the North Carolina Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:58.572Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "967",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "277",
+   "title": "Will the Democratic Party win the North Carolina Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:57.553Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "966",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "276",
+   "title": "Will the Independent Party win the Montana Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:56.625Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "965",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "275",
+   "title": "Will the Republican Party win the Montana Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:55.545Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "964",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "274",
+   "title": "Will the Democratic Party win the Montana Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:54.569Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "963",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "273",
+   "title": "Will the Republican Party win the Mississippi Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:53.563Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "962",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "272",
+   "title": "Will the Democratic Party win the Mississippi Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:52.549Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "961",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "271",
+   "title": "Will the Republican Party win the Maine Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:50.521Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "960",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "270",
+   "title": "Will the Democratic Party win the Maine Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:49.408Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "959",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "269",
+   "title": "Will the Republican Party win the Louisiana Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:47.960Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "958",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "268",
+   "title": "Will the Democratic Party win the Louisiana Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:46.967Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "957",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "267",
+   "title": "Will the Republican Party win the Kentucky Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:46.008Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "956",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "266",
+   "title": "Will the Democratic Party win the Kentucky Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:44.948Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "955",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "265",
+   "title": "Will the Republican Party win the Illinois Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:43.466Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "954",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "264",
+   "title": "Will the Democratic Party win the Illinois Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:42.434Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "953",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "263",
+   "title": "Will the Republican Party win the Idaho Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:41.444Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "952",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "262",
+   "title": "Will the Democratic Party win the Idaho Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:40.333Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "951",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "261",
+   "title": "Will the Republican Party win the Iowa Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:39.282Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "950",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "260",
+   "title": "Will the Democratic Party win the Iowa Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:38.208Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "949",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "259",
+   "title": "Will the Republican Party win the Georgia Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:37.249Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "948",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "258",
+   "title": "Will the Democratic Party win the Georgia Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:36.184Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "947",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "257",
+   "title": "Will the Republican Party win the Colorado Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:34.128Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "946",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "256",
+   "title": "Will the Democratic Party win the Colorado Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:33.106Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "945",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "255",
+   "title": "Will the Republican Party win the Arkansas Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:32.064Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "944",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "254",
+   "title": "Will the Democratic Party win the Arkansas Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:31.120Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "943",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "253",
+   "title": "Will the Republican Party win the Alabama Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:30.045Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "942",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "252",
+   "title": "Will the Democratic Party win the Alabama Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:29.077Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "941",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "251",
+   "title": "Will the Democratic Party win the VA-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:25.522Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "940",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "250",
+   "title": "Will the Republican Party win the VA-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:24.065Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "939",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "249",
+   "title": "Will the Republican Party win the VA-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:22.710Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "938",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "248",
+   "title": "Will the Republican Party win the TX-28 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:21.451Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "937",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "247",
+   "title": "Will the Democratic Party win the TX-28 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:20.458Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "936",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "246",
+   "title": "Will the Republican Party win the TX-23 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:19.409Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "935",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "245",
+   "title": "Will the Democratic Party win the TX-23 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:18.396Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "934",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "244",
+   "title": "Will the Republican Party win the TX-15 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:17.278Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "933",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "243",
+   "title": "Will the Democratic Party win the TX-15 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:16.336Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "932",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "242",
+   "title": "Will the Republican Party win the SC-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:14.886Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "931",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "241",
+   "title": "Will the Democratic Party win the SC-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:13.936Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "930",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "240",
+   "title": "Will the Republican Party win the PA-10 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:12.958Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "929",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "239",
+   "title": "Will the Democratic Party win the PA-10 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:12.035Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "928",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "238",
+   "title": "Will the Republican Party win the PA-08 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:11.107Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "927",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "237",
+   "title": "Will the Democratic Party win the PA-08 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:10.158Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "926",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "236",
+   "title": "Will the Republican Party win the PA-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:09.226Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "925",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "235",
+   "title": "Will the Democratic Party win the PA-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:08.309Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "924",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "234",
+   "title": "Will the Republican Party win the PA-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:07.258Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "923",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "233",
+   "title": "Will the Democratic Party win the PA-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:06.330Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "922",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "232",
+   "title": "Will the Republican Party win the NY-17 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:05.387Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "921",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "231",
+   "title": "Will the Democratic Party win the NY-17 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:04.420Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "920",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "230",
+   "title": "Will the Republican Party win the NY-13 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:03.467Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "919",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "229",
+   "title": "Will the Democratic Party win the NY-13 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:02.518Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "918",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "228",
+   "title": "Will the Republican Party win the NJ-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:01.605Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "917",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "227",
+   "title": "Will the Democratic Party win the NJ-07 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:41:00.398Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "916",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "226",
+   "title": "Will the Republican Party win the NE-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:58.816Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "915",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "225",
+   "title": "Will the Democratic Party win the NE-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:57.837Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "914",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "224",
+   "title": "Will the Republican Party win the MT-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:56.816Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "913",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "223",
+   "title": "Will the Democratic Party win the MT-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:55.869Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "912",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "222",
+   "title": "Will the Republican Party win the ME-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:52.131Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "911",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "221",
+   "title": "Will the Democratic Party win the ME-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:51.069Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "910",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "220",
+   "title": "Will the Republican Party win the KY-04 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:50.039Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "909",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "219",
+   "title": "Will the Democratic Party win the KY-04 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:49.110Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "908",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "218",
+   "title": "Will the Republican Party win the IA-03 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:47.995Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "907",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "217",
+   "title": "Will the Democratic Party win the IA-03 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:47.001Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "906",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "216",
+   "title": "Will the Republican Party win the IA-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:46.005Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "905",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "215",
+   "title": "Will the Democratic Party win the IA-02 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:45.040Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "904",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "214",
+   "title": "Will the Republican Party win the IA-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:44.039Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "903",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "213",
+   "title": "Will the Democratic Party win the IA-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:42.920Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "902",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "212",
+   "title": "Will the Republican Party win the FL-13 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:40.371Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "901",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "211",
+   "title": "Will the Democratic Party win the FL-09 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:38.876Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "900",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "210",
+   "title": "Will the Republican Party win the CO-08 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:37.334Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "899",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "209",
+   "title": "Will the Democratic Party win the CO-08 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:36.336Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "898",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "208",
+   "title": "Will the Republican Party win the CO-04 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:35.349Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "897",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "207",
+   "title": "Will the Democratic Party win the CO-04 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:34.305Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "896",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "206",
+   "title": "Will the Republican Party win the CO-03 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:33.329Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "895",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "205",
+   "title": "Will the Democratic Party win the CO-03 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:32.275Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "894",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "204",
+   "title": "Will the Republican Party win the CA-48 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:31.310Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "893",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "203",
+   "title": "Will the Democratic Party win the CA-48 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:30.235Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "892",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "202",
+   "title": "Will the Republican Party win the CA-22 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:29.246Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "891",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "201",
+   "title": "Will the Democratic Party win the CA-22 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:28.287Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "890",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "200",
+   "title": "Will the Republican Party win the AZ-06 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:27.341Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "889",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "199",
+   "title": "Will the Democratic Party win the AZ-06 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:26.233Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "888",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "198",
+   "title": "Will the Republican Party win the AZ-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:25.287Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "887",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "197",
+   "title": "Will the Democratic Party win the AZ-01 House race?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:24.229Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "886",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "196",
+   "title": "Will the Republican Party win the Texas Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:21.081Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "885",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "195",
+   "title": "Will the Democratic Party win the Texas Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:19.997Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "884",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "194",
+   "title": "Will the Democratic Party win the South Dakota Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:18.213Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "883",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "193",
+   "title": "Will the Republican Party win the South Carolina Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:17.189Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "882",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "192",
+   "title": "Will the Democratic Party win the South Carolina Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:16.197Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "881",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "191",
+   "title": "Will the Independent Party win the Rhode Island Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:14.053Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "880",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "190",
+   "title": "Will the Republican Party win the Pennsylvania Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:11.931Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "879",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "189",
+   "title": "Will the Democratic Party win the Pennsylvania Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:10.886Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "878",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "188",
+   "title": "Will the Republican Party win the Oregon Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:08.182Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "877",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "187",
+   "title": "Will the Democratic Party win the Oregon Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:07.291Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "876",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "186",
+   "title": "Will the Democratic Party win the Oklahoma Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:06.110Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "875",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "185",
+   "title": "Will the Republican Party win the New York Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:05.020Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "874",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "184",
+   "title": "Will the Democratic Party win the New York Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:04.111Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "873",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "183",
+   "title": "Will the Republican Party win the Nevada Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:03.166Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "872",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "182",
+   "title": "Will the Democratic Party win the Nevada Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:01.853Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "871",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "181",
+   "title": "Will the Republican Party win the New Mexico Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:40:00.915Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "870",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "180",
+   "title": "Will the Democratic Party win the New Mexico Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:59.960Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "869",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "179",
+   "title": "Will the Republican Party win the Nebraska Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:58.514Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "868",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "178",
+   "title": "Will the Democratic Party win the Nebraska Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:57.602Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "867",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "177",
+   "title": "Will the Republican Party win the Maine Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:55.608Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "866",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "176",
+   "title": "Will the Democratic Party win the Maine Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:54.664Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "865",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "175",
+   "title": "Will the Republican Party win the Maryland Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:53.740Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "864",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "174",
+   "title": "Will the Democratic Party win the Maryland Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:52.833Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "863",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "173",
+   "title": "Will the Republican Party win the Illinois Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:50.824Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "862",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "172",
+   "title": "Will the Democratic Party win the Illinois Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:49.879Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "861",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "171",
+   "title": "Will the Republican Party win the Idaho Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:48.978Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "860",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "170",
+   "title": "Will the Democratic Party win the Idaho Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:48.063Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "859",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "169",
+   "title": "Will the Republican Party win the Iowa Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:47.023Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "858",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "168",
+   "title": "Will the Democratic Party win the Iowa Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:46.096Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "857",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "167",
+   "title": "Will the Republican Party win the Georgia Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:44.476Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "856",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "166",
+   "title": "Will the Democratic Party win the Georgia Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:43.571Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "855",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "165",
+   "title": "Will the Republican Party win the Connecticut Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:42.039Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "854",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "164",
+   "title": "Will the Republican Party win the Colorado Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:40.799Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "853",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "163",
+   "title": "Will the Democratic Party win the Colorado Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:39.898Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "852",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "162",
+   "title": "Will the Republican Party win the California Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:38.993Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "851",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "161",
+   "title": "Will the Democratic Party win the California Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:38.070Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "850",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "160",
+   "title": "Will the Republican Party win the Arizona Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:37.060Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "849",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "159",
+   "title": "Will the Democratic Party win the Arizona Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:36.159Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "848",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "158",
+   "title": "Will the Republican Party win the Arkansas Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:35.250Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "847",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "157",
+   "title": "Will the Democratic Party win the Arkansas Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:34.342Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "846",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "156",
+   "title": "Will the Republican Party win the Alabama Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:33.378Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "845",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "155",
+   "title": "Will the Democratic Party win the Alabama Governor?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:32.436Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Election Outcome"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "844",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "154",
+   "title": "Will the Republican Party win the U.S. Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:30.925Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Freeform"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "843",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "153",
+   "title": "Will the Democratic Party win the U.S. Senate?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:30.068Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Freeform"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "842",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "152",
+   "title": "Will the Republican Party win the U.S. House?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:29.187Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Freeform"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "841",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  },
+  {
+   "id": "151",
+   "title": "Will the Democratic Party win the U.S. House?",
+   "thumbnailUrl": null,
+   "status": "open",
+   "createdAt": "2026-08-24T20:39:28.210Z",
+   "settlementDate": "2026-11-04T17:00:00.000Z",
+   "settledWith": null,
+   "settledOn": null,
+   "categories": [
+    "Freeform"
+   ],
+   "isComposite": false,
+   "isMultiOutcome": false,
+   "exchanges": [
+    {
+     "id": "840",
+     "option": "YES",
+     "latestPrice": null,
+     "initialPrice": 0.5
+    }
+   ],
+   "creator": {
+    "id": "sig-admin",
+    "username": "SIG"
+   }
+  }
+ ]
+}

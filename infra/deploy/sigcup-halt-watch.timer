@@ -1,0 +1,11 @@
+[Unit]
+Description=Run sigcup halt watch every minute
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=60s
+AccuracySec=5s
+Unit=sigcup-halt-watch.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,15 @@
+# One run of halt_watch.py (stdlib-only; no venv, no docker). Triggered every minute by
+# sigcup-halt-watch.timer. Telegram alert if the app's control API is unreachable > 3 min
+# or the kill switch / pause has been on > 5 min. Install: see README-deploy (section 9).
+[Unit]
+Description=sigcup halt watch (independent kill/app-down Telegram check)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/sigcup
+ExecStart=/usr/bin/python3 /opt/sigcup/infra/deploy/halt_watch.py --halt-after-s 31536000
+TimeoutStartSec=50

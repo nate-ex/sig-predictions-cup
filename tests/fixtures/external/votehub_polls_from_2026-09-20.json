@@ -1,0 +1,2064 @@
+[
+ {
+  "id": "us-202marf54f428e",
+  "poll_type": "us-senator",
+  "sample_size": 1050,
+  "population": "rv",
+  "url": "https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-september-2026/",
+  "created_at": "2026-09-22",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-20",
+  "pollster": "Marist University",
+  "answers": [
+   {
+    "choice": "Ashley Hinson",
+    "pct": 42.0
+   },
+   {
+    "choice": "Josh Turek",
+    "pct": 50.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Iowa"
+ },
+ {
+  "id": "us-202insad41796a",
+  "poll_type": "us-senator",
+  "sample_size": 600,
+  "population": "lv",
+  "url": "https://insideradvantage.com/insideradvantage-florida-u-s-senate-survey-moody-leads-nixon-by-7/?utm_source=rss&utm_medium=rss&utm_campaign=insideradvantage-florida-u-s-senate-survey-moody-leads-nixon-by-7",
+  "created_at": "2026-09-22",
+  "start_date": "2026-09-20",
+  "end_date": "2026-09-21",
+  "pollster": "InsiderAdvantage",
+  "answers": [
+   {
+    "choice": "Ashley Moody",
+    "pct": 49.3
+   },
+   {
+    "choice": "Angie Nixon",
+    "pct": 41.8
+   },
+   {
+    "choice": "Neil Gillespie",
+    "pct": 2.4
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Florida"
+ },
+ {
+  "id": "us-202suf59500e62",
+  "poll_type": "us-senator",
+  "sample_size": 500,
+  "population": "lv",
+  "url": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/other-states#collapse-September-22-2026-Michigan-Governor-and-US-Senate-Statewide-and-Bellwether",
+  "created_at": "2026-09-22",
+  "start_date": "2026-09-16",
+  "end_date": "2026-09-20",
+  "pollster": "Suffolk University",
+  "answers": [
+   {
+    "choice": "Abdul El-Sayed",
+    "pct": 47.0
+   },
+   {
+    "choice": "Mike Rogers",
+    "pct": 40.0
+   },
+   {
+    "choice": "Lydia Christensen",
+    "pct": 1.0
+   },
+   {
+    "choice": "Tim Long",
+    "pct": 0.0
+   },
+   {
+    "choice": "Douglas P. Marsh",
+    "pct": 0.0
+   },
+   {
+    "choice": "Walter P. Kristy",
+    "pct": 1.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "gov202suf29857b9c",
+  "poll_type": "governor",
+  "sample_size": 500,
+  "population": "lv",
+  "url": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/other-states#collapse-September-22-2026-Michigan-Governor-and-US-Senate-Statewide-and-Bellwether",
+  "created_at": "2026-09-22",
+  "start_date": "2026-09-16",
+  "end_date": "2026-09-20",
+  "pollster": "Suffolk University",
+  "answers": [
+   {
+    "choice": "Jocelyn Benson",
+    "pct": 51.0
+   },
+   {
+    "choice": "John James",
+    "pct": 34.0
+   },
+   {
+    "choice": "Anthony Hudson",
+    "pct": 1.0
+   },
+   {
+    "choice": "Donna Brandenburg",
+    "pct": 0.0
+   },
+   {
+    "choice": "Douglas Campbell",
+    "pct": 2.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "gov202marf9ae66ed",
+  "poll_type": "governor",
+  "sample_size": 1050,
+  "population": "rv",
+  "url": "https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-september-2026/",
+  "created_at": "2026-09-22",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-20",
+  "pollster": "Marist University",
+  "answers": [
+   {
+    "choice": "Rob Sand",
+    "pct": 54.0
+   },
+   {
+    "choice": "Zach Lahn",
+    "pct": 42.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Iowa"
+ },
+ {
+  "id": "gov202surd1c462e5",
+  "poll_type": "governor",
+  "sample_size": 742,
+  "population": "lv",
+  "url": "https://www.10news.com/americavotes/poll-xavier-becerra-leads-california-gubernatorial-race-in-statewide-survey",
+  "created_at": "2026-09-22",
+  "start_date": "2026-09-15",
+  "end_date": "2026-09-20",
+  "pollster": "SurveyUSA",
+  "answers": [
+   {
+    "choice": "Xavier Becerra",
+    "pct": 55.0
+   },
+   {
+    "choice": "Steve Hilton",
+    "pct": 33.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "KGTV (San Diego)",
+   "The San Diego Union Tribune"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 California"
+ },
+ {
+  "id": "gov202quie0227b77",
+  "poll_type": "governor",
+  "sample_size": 1026,
+  "population": "lv",
+  "url": "https://poll.qu.edu/poll-release?releaseid=3967",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-20",
+  "pollster": "Quinnipiac University",
+  "answers": [
+   {
+    "choice": "Kathy Hochul",
+    "pct": 58.0
+   },
+   {
+    "choice": "Bruce Blakeman",
+    "pct": 39.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 New York"
+ },
+ {
+  "id": "gov202co/08a815fe",
+  "poll_type": "governor",
+  "sample_size": 843,
+  "population": "lv",
+  "url": "https://battlegrounds.coefficient.org/mi/",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-21",
+  "end_date": "2026-09-23",
+  "pollster": "co/efficient",
+  "answers": [
+   {
+    "choice": "Jocelyn Benson",
+    "pct": 47.0
+   },
+   {
+    "choice": "John James",
+    "pct": 44.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "us-202co/b838141c",
+  "poll_type": "us-senator",
+  "sample_size": 843,
+  "population": "lv",
+  "url": "https://battlegrounds.coefficient.org/mi/",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-21",
+  "end_date": "2026-09-23",
+  "pollster": "co/efficient",
+  "answers": [
+   {
+    "choice": "Abdul El-Sayed",
+    "pct": 50.0
+   },
+   {
+    "choice": "Mike Rogers",
+    "pct": 50.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "gov202the361d1d72",
+  "poll_type": "governor",
+  "sample_size": 615,
+  "population": "lv",
+  "url": "https://sri.siena.edu/2026/09/24/nytimes-philadelphia-inquirer-siena-poll-of-likely-pennsylvania-voters/",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-15",
+  "end_date": "2026-09-22",
+  "pollster": "The New York Times/Siena University",
+  "answers": [
+   {
+    "choice": "Josh Shapiro",
+    "pct": 58.0
+   },
+   {
+    "choice": "Stacy Garrity",
+    "pct": 38.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "The Philadelphia Inquirer"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Pennsylvania"
+ },
+ {
+  "id": "us-202the9a68a494",
+  "poll_type": "us-senator",
+  "sample_size": 619,
+  "population": "lv",
+  "url": "https://www.nytimes.com/2026/09/24/us/politics/democrats-show-strength-in-michigan-senate-race-but-trail-in-maine-polls-find.html",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-15",
+  "end_date": "2026-09-22",
+  "pollster": "The New York Times/Siena University",
+  "answers": [
+   {
+    "choice": "Susan Collins",
+    "pct": 49.0
+   },
+   {
+    "choice": "Troy Jackson",
+    "pct": 46.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Portland Press Herald"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Maine"
+ },
+ {
+  "id": "us-202thecf4746de",
+  "poll_type": "us-senator",
+  "sample_size": 605,
+  "population": "lv",
+  "url": "https://www.nytimes.com/2026/09/24/us/politics/democrats-show-strength-in-michigan-senate-race-but-trail-in-maine-polls-find.html",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-15",
+  "end_date": "2026-09-22",
+  "pollster": "The New York Times/Siena University",
+  "answers": [
+   {
+    "choice": "Abdul El-Sayed",
+    "pct": 49.0
+   },
+   {
+    "choice": "Mike Rogers",
+    "pct": 44.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "gov202uc 6d968dc2",
+  "poll_type": "governor",
+  "sample_size": 4512,
+  "population": "lv",
+  "url": "https://www.latimes.com/california/story/2026-09-24/high-cost-of-living-tops-voter-concerns-becerra-remains-front-runner-in-governors-race-new-poll-shows",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-15",
+  "end_date": "2026-09-20",
+  "pollster": "UC Berkeley Institute of Governmental Studies",
+  "answers": [
+   {
+    "choice": "Xavier Becerra",
+    "pct": 58.0
+   },
+   {
+    "choice": "Steve Hilton",
+    "pct": 33.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Los Angeles Times"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 California"
+ },
+ {
+  "id": "us-202the55816505",
+  "poll_type": "us-senator",
+  "sample_size": 613,
+  "population": "lv",
+  "url": "https://www.nytimes.com/2026/09/24/us/politics/democrats-show-strength-in-michigan-senate-race-but-trail-in-maine-polls-find.html",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-15",
+  "end_date": "2026-09-22",
+  "pollster": "The New York Times/Siena University",
+  "answers": [
+   {
+    "choice": "Chris Pappas",
+    "pct": 50.0
+   },
+   {
+    "choice": "John Sununu",
+    "pct": 45.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 New Hampshire"
+ },
+ {
+  "id": "us-202fraa24d50e1",
+  "poll_type": "us-representative",
+  "sample_size": 357,
+  "population": "rv",
+  "url": "https://www.fandmpoll.org/franklin-marshall-college-poll-release-pa-7th-and-10th-congressional-districts-september-2026/?ref=franklin-marshall-college-poll-newsletter",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-09",
+  "end_date": "2026-09-20",
+  "pollster": "Franklin & Marshall College",
+  "answers": [
+   {
+    "choice": "Ryan Mackenzie",
+    "pct": 40.0
+   },
+   {
+    "choice": "Bob Brooks",
+    "pct": 45.0
+   }
+  ],
+  "seat_name": "PA-07",
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 PA-07"
+ },
+ {
+  "id": "us-202frae23de26f",
+  "poll_type": "us-representative",
+  "sample_size": 390,
+  "population": "rv",
+  "url": "https://www.fandmpoll.org/franklin-marshall-college-poll-release-pa-7th-and-10th-congressional-districts-september-2026/?ref=franklin-marshall-college-poll-newsletter",
+  "created_at": "2026-09-24",
+  "start_date": "2026-09-09",
+  "end_date": "2026-09-20",
+  "pollster": "Franklin & Marshall College",
+  "answers": [
+   {
+    "choice": "Janelle Stelson",
+    "pct": 47.0
+   },
+   {
+    "choice": "Scott Perry",
+    "pct": 44.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 PA-10"
+ },
+ {
+  "id": "us-202qua2790f813",
+  "poll_type": "us-senator",
+  "sample_size": 695,
+  "population": "lv",
+  "url": "https://quantusinsights.org/polling/f/brown-and-husted-deadlocked-in-ohio-senate-race",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-21",
+  "end_date": "2026-09-23",
+  "pollster": "Quantus Insights",
+  "answers": [
+   {
+    "choice": "Sherrod Brown",
+    "pct": 47.8
+   },
+   {
+    "choice": "Jon Husted",
+    "pct": 47.3
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Ohio"
+ },
+ {
+  "id": "us-202gba03b575d0",
+  "poll_type": "us-representative",
+  "sample_size": 500,
+  "population": "lv",
+  "url": "https://bsky.app/profile/the-downballot.com/post/3mwbqbuzrn22f",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-18",
+  "end_date": "2026-09-21",
+  "pollster": "GBAO Strategies",
+  "answers": [
+   {
+    "choice": "Brad Finstad",
+    "pct": 46.0
+   },
+   {
+    "choice": "Jake Johnson",
+    "pct": 47.0
+   }
+  ],
+  "seat_name": "MN-01",
+  "sponsors": [
+   "House Majority PAC"
+  ],
+  "internal": false,
+  "partisan": "DEM",
+  "subject": "2026 MN-01"
+ },
+ {
+  "id": "gov202steb5a21bdb",
+  "poll_type": "governor",
+  "sample_size": 830,
+  "population": "lv",
+  "url": "https://www.stetson.edu/artsci/cpor/media/cpor-sept.-2026-poll-final.pdf",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-14",
+  "end_date": "2026-09-21",
+  "pollster": "Stetson University Center for Public Opinion Research",
+  "answers": [
+   {
+    "choice": "Byron Donalds",
+    "pct": 51.0
+   },
+   {
+    "choice": "David Jolly",
+    "pct": 39.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Florida"
+ },
+ {
+  "id": "us-202ste67ef4e2d",
+  "poll_type": "us-senator",
+  "sample_size": 830,
+  "population": "lv",
+  "url": "https://www.stetson.edu/artsci/cpor/media/cpor-sept.-2026-poll-final.pdf",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-14",
+  "end_date": "2026-09-21",
+  "pollster": "Stetson University Center for Public Opinion Research",
+  "answers": [
+   {
+    "choice": "Ashley Moody",
+    "pct": 51.0
+   },
+   {
+    "choice": "Angie Nixon",
+    "pct": 40.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Florida"
+ },
+ {
+  "id": "us-202uni02a0a46f",
+  "poll_type": "us-senator",
+  "sample_size": 1418,
+  "population": "lv",
+  "url": "https://scholars.unh.edu/survey_center_polls/1005/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-21",
+  "pollster": "University of New Hampshire",
+  "answers": [
+   {
+    "choice": "Chris Pappas",
+    "pct": 50.0
+   },
+   {
+    "choice": "John Sununu",
+    "pct": 42.0
+   },
+   {
+    "choice": "Edmond Laplante",
+    "pct": 2.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 New Hampshire"
+ },
+ {
+  "id": "us-202unic08cf0d0",
+  "poll_type": "us-representative",
+  "sample_size": 711,
+  "population": "lv",
+  "url": "https://scholars.unh.edu/survey_center_polls/1005/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-21",
+  "pollster": "University of New Hampshire",
+  "answers": [
+   {
+    "choice": "Stephany Shaheen",
+    "pct": 46.0
+   },
+   {
+    "choice": "Anthony DiLorenzo",
+    "pct": 42.0
+   }
+  ],
+  "seat_name": "NH-01",
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 NH-01"
+ },
+ {
+  "id": "us-202unie2f0d260",
+  "poll_type": "us-representative",
+  "sample_size": 702,
+  "population": "lv",
+  "url": "https://scholars.unh.edu/survey_center_polls/1005/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-21",
+  "pollster": "University of New Hampshire",
+  "answers": [
+   {
+    "choice": "Maggie Goodlander",
+    "pct": 56.0
+   },
+   {
+    "choice": "Lily Tang Williams",
+    "pct": 35.0
+   },
+   {
+    "choice": "Robbie Mahrou",
+    "pct": 3.0
+   }
+  ],
+  "seat_name": "NH-02",
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 NH-02"
+ },
+ {
+  "id": "gov202uni4f540392",
+  "poll_type": "governor",
+  "sample_size": 1418,
+  "population": "lv",
+  "url": "https://scholars.unh.edu/survey_center_polls/1005/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-21",
+  "pollster": "University of New Hampshire",
+  "answers": [
+   {
+    "choice": "Kelly Ayotte",
+    "pct": 47.0
+   },
+   {
+    "choice": "Cinde Warmington",
+    "pct": 43.0
+   },
+   {
+    "choice": "Stephen Villee",
+    "pct": 2.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 New Hampshire"
+ },
+ {
+  "id": "gov202uni39c6b60e",
+  "poll_type": "governor",
+  "sample_size": 835,
+  "population": "lv",
+  "url": "https://scholars.unh.edu/survey_center_polls/1006/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-21",
+  "pollster": "University of New Hampshire",
+  "answers": [
+   {
+    "choice": "Amanda Janoo",
+    "pct": 49.0
+   },
+   {
+    "choice": "Phil Scott",
+    "pct": 43.0
+   },
+   {
+    "choice": "Brian Judd",
+    "pct": 2.0
+   },
+   {
+    "choice": "Dean Roy",
+    "pct": 0.0
+   },
+   {
+    "choice": "June Goodband",
+    "pct": 0.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Vermont"
+ },
+ {
+  "id": "us-202uni97eb1c51",
+  "poll_type": "us-representative",
+  "sample_size": 835,
+  "population": "lv",
+  "url": "https://scholars.unh.edu/survey_center_polls/1006/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-21",
+  "pollster": "University of New Hampshire",
+  "answers": [
+   {
+    "choice": "Becca Balint",
+    "pct": 66.0
+   },
+   {
+    "choice": "Gerald Malloy",
+    "pct": 30.0
+   },
+   {
+    "choice": "Adam Ortiz",
+    "pct": 0.0
+   },
+   {
+    "choice": "Phoenix Altair",
+    "pct": 0.0
+   },
+   {
+    "choice": "Suzanne Seymour",
+    "pct": 1.0
+   },
+   {
+    "choice": "Ryan Walton",
+    "pct": 0.0
+   }
+  ],
+  "seat_name": "VT-01",
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 VT-01"
+ },
+ {
+  "id": "us-202uni51f1c418",
+  "poll_type": "us-senator",
+  "sample_size": 1312,
+  "population": "lv",
+  "url": "https://scholars.unh.edu/survey_center_polls/1007/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-17",
+  "end_date": "2026-09-21",
+  "pollster": "University of New Hampshire",
+  "answers": [
+   {
+    "choice": "Troy Jackson",
+    "pct": 51.0
+   },
+   {
+    "choice": "Susan Collins",
+    "pct": 47.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Maine"
+ },
+ {
+  "id": "us-202wedd2e2b8b0",
+  "poll_type": "us-senator",
+  "sample_size": 500,
+  "population": "lv",
+  "url": "https://drive.google.com/drive/u/0/folders/1VKLmawSn60cr7L9HCx9mtZDvATC20N5u",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-22",
+  "end_date": "2026-09-24",
+  "pollster": "Wedgewood Polls",
+  "answers": [
+   {
+    "choice": "Roger Marshall",
+    "pct": 48.0
+   },
+   {
+    "choice": "Adam Hamilton",
+    "pct": 50.0
+   },
+   {
+    "choice": "David Graham",
+    "pct": 2.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Kansas"
+ },
+ {
+  "id": "gov202wed2c3eda94",
+  "poll_type": "governor",
+  "sample_size": 500,
+  "population": "lv",
+  "url": "https://drive.google.com/drive/u/0/folders/1VKLmawSn60cr7L9HCx9mtZDvATC20N5u",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-22",
+  "end_date": "2026-09-24",
+  "pollster": "Wedgewood Polls",
+  "answers": [
+   {
+    "choice": "Ty Masterson",
+    "pct": 52.0
+   },
+   {
+    "choice": "Cindy Holscher",
+    "pct": 48.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Kansas"
+ },
+ {
+  "id": "us-202bigbe8a8854",
+  "poll_type": "us-senator",
+  "sample_size": 678,
+  "population": "lv",
+  "url": "https://www.bigdatapoll.com/blog/peach-state-poll-jon-ossoff-opens-up-lead-over-mike-collins-in-georgia/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-21",
+  "end_date": "2026-09-23",
+  "pollster": "Big Data Poll",
+  "answers": [
+   {
+    "choice": "Jon Ossoff",
+    "pct": 55.4
+   },
+   {
+    "choice": "Mike Collins",
+    "pct": 44.6
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Public Polling Project"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Georgia"
+ },
+ {
+  "id": "gov202bigf56bfd9a",
+  "poll_type": "governor",
+  "sample_size": 678,
+  "population": "lv",
+  "url": "https://www.bigdatapoll.com/blog/peach-state-poll-jon-ossoff-opens-up-lead-over-mike-collins-in-georgia/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-21",
+  "end_date": "2026-09-23",
+  "pollster": "Big Data Poll",
+  "answers": [
+   {
+    "choice": "Rick Jackson",
+    "pct": 50.5
+   },
+   {
+    "choice": "Keisha Lance Bottoms",
+    "pct": 49.5
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Public Polling Project"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Georgia"
+ },
+ {
+  "id": "gov202theb70a3a4b",
+  "poll_type": "governor",
+  "sample_size": 619,
+  "population": "lv",
+  "url": "https://www.nytimes.com/interactive/2026/09/25/polls/times-siena-poll-me-crosstabs.html",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-15",
+  "end_date": "2026-09-22",
+  "pollster": "The New York Times/Siena University",
+  "answers": [
+   {
+    "choice": "Hannah Pingree",
+    "pct": 47.0
+   },
+   {
+    "choice": "Bobby Charles",
+    "pct": 34.0
+   },
+   {
+    "choice": "Rick Bennett",
+    "pct": 8.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Portland Press Herald",
+   "Maine Trust for Local News"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Maine"
+ },
+ {
+  "id": "gov202the5a3a4173",
+  "poll_type": "governor",
+  "sample_size": 613,
+  "population": "lv",
+  "url": "https://www.nytimes.com/interactive/2026/09/25/polls/times-siena-poll-nh-crosstabs.html",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-15",
+  "end_date": "2026-09-22",
+  "pollster": "The New York Times/Siena University",
+  "answers": [
+   {
+    "choice": "Kelly Ayotte",
+    "pct": 52.0
+   },
+   {
+    "choice": "Cinde Warmington",
+    "pct": 41.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 New Hampshire"
+ },
+ {
+  "id": "gov202the033a69e6",
+  "poll_type": "governor",
+  "sample_size": 605,
+  "population": "lv",
+  "url": "https://www.nytimes.com/interactive/2026/09/25/polls/times-siena-poll-mi-crosstabs.html",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-15",
+  "end_date": "2026-09-22",
+  "pollster": "The New York Times/Siena University",
+  "answers": [
+   {
+    "choice": "Jocelyn Benson",
+    "pct": 48.0
+   },
+   {
+    "choice": "John James",
+    "pct": 43.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "us-202sli284b821d",
+  "poll_type": "us-senator",
+  "sample_size": 1007,
+  "population": "lv",
+  "url": "https://texaspublicopinionresearch.substack.com/p/new-poll-in-texas-general-election-662",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-19",
+  "end_date": "2026-09-22",
+  "pollster": "Slingshot Strategies",
+  "answers": [
+   {
+    "choice": "James Talarico",
+    "pct": 49.0
+   },
+   {
+    "choice": "Ken Paxton",
+    "pct": 45.0
+   },
+   {
+    "choice": "Ted Brown",
+    "pct": 3.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Texas Public Opinion Research"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Texas"
+ },
+ {
+  "id": "gov202slieae997f0",
+  "poll_type": "governor",
+  "sample_size": 1007,
+  "population": "lv",
+  "url": "https://texaspublicopinionresearch.substack.com/p/new-poll-in-texas-general-election-662",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-19",
+  "end_date": "2026-09-22",
+  "pollster": "Slingshot Strategies",
+  "answers": [
+   {
+    "choice": "Greg Abbott",
+    "pct": 50.0
+   },
+   {
+    "choice": "Gina Hinojosa",
+    "pct": 46.0
+   },
+   {
+    "choice": "Pat Dixon",
+    "pct": 2.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Texas Public Opinion Research"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Texas"
+ },
+ {
+  "id": "us-202insbbb32dd3",
+  "poll_type": "us-senator",
+  "sample_size": 1200,
+  "population": "lv",
+  "url": "https://insideradvantage.com/insideradvantage-georgia-survey-jackson-leads-by-two-in-race-for-governor-ossoff-leads-by-eight-in-senate-contest/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-22",
+  "end_date": "2026-09-23",
+  "pollster": "InsiderAdvantage",
+  "answers": [
+   {
+    "choice": "Jon Ossoff",
+    "pct": 50.0
+   },
+   {
+    "choice": "Mike Collins",
+    "pct": 42.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Georgia"
+ },
+ {
+  "id": "gov202insa0df0d3c",
+  "poll_type": "governor",
+  "sample_size": 1200,
+  "population": "lv",
+  "url": "https://insideradvantage.com/insideradvantage-georgia-survey-jackson-leads-by-two-in-race-for-governor-ossoff-leads-by-eight-in-senate-contest/",
+  "created_at": "2026-09-25",
+  "start_date": "2026-09-22",
+  "end_date": "2026-09-23",
+  "pollster": "InsiderAdvantage",
+  "answers": [
+   {
+    "choice": "Rick Jackson",
+    "pct": 48.0
+   },
+   {
+    "choice": "Keisha Lance Bottoms",
+    "pct": 46.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Georgia"
+ },
+ {
+  "id": "us-202har67e7828b",
+  "poll_type": "us-representative",
+  "sample_size": 500,
+  "population": "lv",
+  "url": "https://x.com/cjwarnke/status/2104619061556457603",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-22",
+  "end_date": "2026-09-24",
+  "pollster": "Hart Research Associates",
+  "answers": [
+   {
+    "choice": "Mike Carey",
+    "pct": 45.0
+   },
+   {
+    "choice": "Don Leonard",
+    "pct": 46.0
+   }
+  ],
+  "seat_name": "OH-15",
+  "sponsors": [
+   "House Majority PAC"
+  ],
+  "internal": false,
+  "partisan": "DEM",
+  "subject": "2026 OH-15"
+ },
+ {
+  "id": "us-202ame9bedbaa8",
+  "poll_type": "us-representative",
+  "sample_size": 314,
+  "population": "lv",
+  "url": "https://www.montanarightnow.com/elections/aaron-flint-sam-forstag-nearly-tied-for-montana-congressional-district-1/article_96a2f7e1-334a-46c7-9a92-84ccc4c44171.html",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-19",
+  "end_date": "2026-09-24",
+  "pollster": "American Pulse Research & Polling",
+  "answers": [
+   {
+    "choice": "Aaron Flint",
+    "pct": 45.9
+   },
+   {
+    "choice": "Sam Forstag",
+    "pct": 45.4
+   },
+   {
+    "choice": "Nick Sheedy",
+    "pct": 5.4
+   }
+  ],
+  "seat_name": "MT-01",
+  "sponsors": [
+   "KULR-TV"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 MT-01"
+ },
+ {
+  "id": "us-202amec1fe2597",
+  "poll_type": "us-senator",
+  "sample_size": 604,
+  "population": "lv",
+  "url": "https://www.montanarightnow.com/elections/montana-senate-race-kurt-alme-tops-bodnar-and-bankhead-in-new-poll-findings/article_cd8401fb-0470-492c-a53a-c7dfe39552ff.html",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-19",
+  "end_date": "2026-09-24",
+  "pollster": "American Pulse Research & Polling",
+  "answers": [
+   {
+    "choice": "Kurt Alme",
+    "pct": 45.0
+   },
+   {
+    "choice": "Alani Bankhead",
+    "pct": 19.0
+   },
+   {
+    "choice": "Seth Bodnar",
+    "pct": 26.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "KULR-TV"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Montana"
+ },
+ {
+  "id": "gov202cha9102cf63",
+  "poll_type": "governor",
+  "sample_size": 1063,
+  "population": "lv",
+  "url": "https://changeresearch.com/research/2026/2026-09-28-florida-aapor-methodology-statement",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-25",
+  "end_date": "2026-09-27",
+  "pollster": "Change Research",
+  "answers": [
+   {
+    "choice": "Byron Donalds",
+    "pct": 46.0
+   },
+   {
+    "choice": "David Jolly",
+    "pct": 48.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Freedom Project USA"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Florida"
+ },
+ {
+  "id": "us-202chad8109bd5",
+  "poll_type": "us-senator",
+  "sample_size": 1063,
+  "population": "lv",
+  "url": "https://changeresearch.com/research/2026/2026-09-28-florida-aapor-methodology-statement",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-25",
+  "end_date": "2026-09-27",
+  "pollster": "Change Research",
+  "answers": [
+   {
+    "choice": "Ashley Moody",
+    "pct": 48.0
+   },
+   {
+    "choice": "Angie Nixon",
+    "pct": 47.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Freedom Project USA"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Florida"
+ },
+ {
+  "id": "gov202marb1c4f938",
+  "poll_type": "governor",
+  "sample_size": 1298,
+  "population": "rv",
+  "url": "https://maristpoll.marist.edu/polls/midterm-elections-in-ohio-september-2026/",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-24",
+  "end_date": "2026-09-27",
+  "pollster": "Marist University",
+  "answers": [
+   {
+    "choice": "Amy Acton",
+    "pct": 50.0
+   },
+   {
+    "choice": "Vivek Ramaswamy",
+    "pct": 44.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Ohio"
+ },
+ {
+  "id": "us-202mara7f1d430",
+  "poll_type": "us-senator",
+  "sample_size": 1298,
+  "population": "rv",
+  "url": "https://maristpoll.marist.edu/polls/midterm-elections-in-ohio-september-2026/",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-24",
+  "end_date": "2026-09-27",
+  "pollster": "Marist University",
+  "answers": [
+   {
+    "choice": "Sherrod Brown",
+    "pct": 51.0
+   },
+   {
+    "choice": "Jon Husted",
+    "pct": 43.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Ohio"
+ },
+ {
+  "id": "us-202dcc0662cb55",
+  "poll_type": "us-representative",
+  "sample_size": 481,
+  "population": "lv",
+  "url": "https://dccc.org/dccc-polling-memo-oh-09-is-a-dead-heat/",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-22",
+  "end_date": "2026-09-23",
+  "pollster": "DCCC Targeting and Analytics Department",
+  "answers": [
+   {
+    "choice": "Marcy Kaptur",
+    "pct": 48.0
+   },
+   {
+    "choice": "Derek Merrin",
+    "pct": 48.0
+   }
+  ],
+  "seat_name": "OH-09",
+  "sponsors": [],
+  "internal": false,
+  "partisan": "DEM",
+  "subject": "2026 OH-09"
+ },
+ {
+  "id": "gov202sufa08bfacb",
+  "poll_type": "governor",
+  "sample_size": 500,
+  "population": "lv",
+  "url": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/other-states#collapse-September-29-2026-Ohio-Governor-and-US-Senate-with-USA-TODAY-Network-Ohio",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-23",
+  "end_date": "2026-09-27",
+  "pollster": "Suffolk University",
+  "answers": [
+   {
+    "choice": "Amy Acton",
+    "pct": 50.0
+   },
+   {
+    "choice": "Vivek Ramaswamy",
+    "pct": 41.0
+   },
+   {
+    "choice": "Don Kissick",
+    "pct": 3.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "USA Today"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Ohio"
+ },
+ {
+  "id": "us-202dcc0d4b0ded",
+  "poll_type": "us-representative",
+  "sample_size": 495,
+  "population": "lv",
+  "url": "https://hub.nationaljournal.com/dems-choosin-texas",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-21",
+  "end_date": "2026-09-23",
+  "pollster": "DCCC Targeting and Analytics Department",
+  "answers": [
+   {
+    "choice": "Brian Steil",
+    "pct": 48.0
+   },
+   {
+    "choice": "Mitchell Berman",
+    "pct": 48.0
+   }
+  ],
+  "seat_name": "WI-01",
+  "sponsors": [],
+  "internal": false,
+  "partisan": "DEM",
+  "subject": "2026 WI-01"
+ },
+ {
+  "id": "gov202mas4d65da75",
+  "poll_type": "governor",
+  "sample_size": 800,
+  "population": "lv",
+  "url": "https://commonwealthbeacon.org/wp-content/uploads/2026/09/Topline-2026-09-CWB-Ballot-Questions-TUES-RELEASE.pdf",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-14",
+  "end_date": "2026-09-22",
+  "pollster": "MassINC Polling Group",
+  "answers": [
+   {
+    "choice": "Maura Healy",
+    "pct": 51.0
+   },
+   {
+    "choice": "Michael Minogue",
+    "pct": 30.0
+   },
+   {
+    "choice": "Andrea James",
+    "pct": 3.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "CommonWealth Beacon"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Massachusetts"
+ },
+ {
+  "id": "us-202mas5785b9ea",
+  "poll_type": "us-senator",
+  "sample_size": 800,
+  "population": "lv",
+  "url": "https://commonwealthbeacon.org/wp-content/uploads/2026/09/Topline-2026-09-CWB-Ballot-Questions-TUES-RELEASE.pdf",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-14",
+  "end_date": "2026-09-22",
+  "pollster": "MassINC Polling Group",
+  "answers": [
+   {
+    "choice": "Ed Markey",
+    "pct": 52.0
+   },
+   {
+    "choice": "John Deaton",
+    "pct": 26.0
+   },
+   {
+    "choice": "Joe Tache",
+    "pct": 2.0
+   },
+   {
+    "choice": "Shriya Ayyadurai",
+    "pct": 2.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "CommonWealth Beacon"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Massachusetts"
+ },
+ {
+  "id": "gov202cygf2c3fb04",
+  "poll_type": "governor",
+  "sample_size": 600,
+  "population": "lv",
+  "url": "https://enjoyer.com/michigan-poll-fall-2026/",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-18",
+  "end_date": "2026-09-21",
+  "pollster": "Cygnal/Beacon Research",
+  "answers": [
+   {
+    "choice": "Jocelyn Benson",
+    "pct": 45.0
+   },
+   {
+    "choice": "John James",
+    "pct": 38.0
+   },
+   {
+    "choice": "Anthony Hudson",
+    "pct": 3.0
+   },
+   {
+    "choice": "Donna Brandenburg",
+    "pct": 0.0
+   },
+   {
+    "choice": "Douglas Campbell",
+    "pct": 1.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Michigan Enjoyer"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "us-202cyg13fa7f0a",
+  "poll_type": "us-senator",
+  "sample_size": 600,
+  "population": "lv",
+  "url": "https://enjoyer.com/michigan-poll-fall-2026/",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-18",
+  "end_date": "2026-09-21",
+  "pollster": "Cygnal/Beacon Research",
+  "answers": [
+   {
+    "choice": "Abdul El-Sayed",
+    "pct": 45.0
+   },
+   {
+    "choice": "Mike Rogers",
+    "pct": 40.0
+   },
+   {
+    "choice": "Lydia Christensen",
+    "pct": 1.0
+   },
+   {
+    "choice": "Tim Long",
+    "pct": 0.0
+   },
+   {
+    "choice": "Douglas P. Marsh",
+    "pct": 0.0
+   },
+   {
+    "choice": "Walter P. Kristy",
+    "pct": 0.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Michigan Enjoyer"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "us-202big1f625134",
+  "poll_type": "us-senator",
+  "sample_size": 680,
+  "population": "lv",
+  "url": "https://www.bigdatapoll.com/blog/buckeye-state-poll-sherrod-brown-leads-jon-husted-for-us-senate-in-ohio/",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-26",
+  "end_date": "2026-09-27",
+  "pollster": "Big Data Poll",
+  "answers": [
+   {
+    "choice": "Sherrod Brown",
+    "pct": 46.3
+   },
+   {
+    "choice": "Jon Husted",
+    "pct": 42.6
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Public Polling Project"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Ohio"
+ },
+ {
+  "id": "gov202big5e3239e4",
+  "poll_type": "governor",
+  "sample_size": 680,
+  "population": "lv",
+  "url": "https://www.bigdatapoll.com/blog/buckeye-state-poll-sherrod-brown-leads-jon-husted-for-us-senate-in-ohio/",
+  "created_at": "2026-09-29",
+  "start_date": "2026-09-26",
+  "end_date": "2026-09-27",
+  "pollster": "Big Data Poll",
+  "answers": [
+   {
+    "choice": "Amy Acton",
+    "pct": 46.8
+   },
+   {
+    "choice": "Vivek Ramaswamy",
+    "pct": 47.9
+   },
+   {
+    "choice": "Don Kissick",
+    "pct": 5.3
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Public Polling Project"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Ohio"
+ },
+ {
+  "id": "gen202theeb8b068f",
+  "poll_type": "generic-ballot",
+  "sample_size": null,
+  "population": "lv",
+  "url": "https://www.theargumentmag.com/p/the-least-popular-war-since-vietnam",
+  "created_at": "2026-09-30",
+  "start_date": "2026-09-16",
+  "end_date": "2026-09-22",
+  "pollster": "The Argument/Verasight",
+  "answers": [
+   {
+    "choice": "Dem",
+    "pct": 55.0
+   },
+   {
+    "choice": "Rep",
+    "pct": 45.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026"
+ },
+ {
+  "id": "gen202har55021d5f",
+  "poll_type": "generic-ballot",
+  "sample_size": null,
+  "population": "lv",
+  "url": "https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Sep2026_KeyResults.pdf",
+  "created_at": "2026-09-30",
+  "start_date": "2026-09-26",
+  "end_date": "2026-09-28",
+  "pollster": "HarrisX/Harris",
+  "answers": [
+   {
+    "choice": "Dem",
+    "pct": 51.0
+   },
+   {
+    "choice": "Rep",
+    "pct": 49.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Harvard University Center for American Political Studies"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026"
+ },
+ {
+  "id": "gov202mar6e84a0e7",
+  "poll_type": "governor",
+  "sample_size": 692,
+  "population": "lv",
+  "url": "https://law.marquette.edu/poll/2026/09/30/detailed-results-of-the-marquette-law-school-wisconsin-poll-september-16-23-2026/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-16",
+  "end_date": "2026-09-23",
+  "pollster": "Marquette University Law School",
+  "answers": [
+   {
+    "choice": "David Crowley",
+    "pct": 49.0
+   },
+   {
+    "choice": "Tom Tiffany",
+    "pct": 46.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Wisconsin"
+ },
+ {
+  "id": "us-202co/7102b7eb",
+  "poll_type": "us-senator",
+  "sample_size": 1240,
+  "population": "lv",
+  "url": "https://battlegrounds.coefficient.org/me/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-28",
+  "end_date": "2026-09-30",
+  "pollster": "co/efficient",
+  "answers": [
+   {
+    "choice": "Susan Collins",
+    "pct": 48.0
+   },
+   {
+    "choice": "Troy Jackson",
+    "pct": 46.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Maine"
+ },
+ {
+  "id": "gov202co/7572d005",
+  "poll_type": "governor",
+  "sample_size": 1240,
+  "population": "lv",
+  "url": "https://battlegrounds.coefficient.org/me/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-28",
+  "end_date": "2026-09-30",
+  "pollster": "co/efficient",
+  "answers": [
+   {
+    "choice": "Hannah Pingree",
+    "pct": 47.0
+   },
+   {
+    "choice": "Bobby Charles",
+    "pct": 38.0
+   },
+   {
+    "choice": "Rick Bennett",
+    "pct": 6.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Maine"
+ },
+ {
+  "id": "us-202beac0286b40",
+  "poll_type": "us-senator",
+  "sample_size": 1028,
+  "population": "lv",
+  "url": "https://www.foxnews.com/politics/fox-news-poll-michigan-voters-split-between-el-sayed-rogers",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-24",
+  "end_date": "2026-09-28",
+  "pollster": "Beacon Research/Shaw & Co. Research",
+  "answers": [
+   {
+    "choice": "Abdul El-Sayed",
+    "pct": 50.0
+   },
+   {
+    "choice": "Mike Rogers",
+    "pct": 49.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Fox News"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "gov202bea0796a0d8",
+  "poll_type": "governor",
+  "sample_size": 1028,
+  "population": "lv",
+  "url": "https://www.foxnews.com/politics/fox-news-poll-michigan-voters-split-between-el-sayed-rogers",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-24",
+  "end_date": "2026-09-28",
+  "pollster": "Beacon Research/Shaw & Co. Research",
+  "answers": [
+   {
+    "choice": "Jocelyn Benson",
+    "pct": 54.0
+   },
+   {
+    "choice": "John James",
+    "pct": 45.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Fox News"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 Michigan"
+ },
+ {
+  "id": "us-202bigf2db767c",
+  "poll_type": "us-senator",
+  "sample_size": 642,
+  "population": "lv",
+  "url": "https://www.bigdatapoll.com/blog/tar-heel-state-poll-roy-cooper-holds-solid-lead-over-michael-whatley-for-us-senate-in-north-carolina/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-27",
+  "end_date": "2026-09-29",
+  "pollster": "Big Data Poll",
+  "answers": [
+   {
+    "choice": "Roy Cooper",
+    "pct": 51.0
+   },
+   {
+    "choice": "Michael Whatley",
+    "pct": 39.0
+   },
+   {
+    "choice": "Shannon Bray",
+    "pct": 7.0
+   },
+   {
+    "choice": "Michael Dublin",
+    "pct": 4.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Public Polling Project"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 North Carolina"
+ },
+ {
+  "id": "us-202emefa6f3e99",
+  "poll_type": "us-representative",
+  "sample_size": 400,
+  "population": "lv",
+  "url": "https://emersoncollegepolling.com/ny-17-2026-poll/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-27",
+  "end_date": "2026-09-29",
+  "pollster": "Emerson College",
+  "answers": [
+   {
+    "choice": "Cait Conley",
+    "pct": 48.0
+   },
+   {
+    "choice": "Mike Lawler",
+    "pct": 46.0
+   }
+  ],
+  "seat_name": "NY-17",
+  "sponsors": [
+   "WPIX"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 NY-17"
+ },
+ {
+  "id": "us-202the7176ba8a",
+  "poll_type": "us-representative",
+  "sample_size": 609,
+  "population": "lv",
+  "url": "https://www.washingtonpost.com/politics/2026/10/01/shannon-taylor-has-edge-over-rob-wittman-virginia-house-district-post-poll-finds/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-23",
+  "end_date": "2026-09-28",
+  "pollster": "The Washington Post/George Mason University Schar School of Policy and Government",
+  "answers": [
+   {
+    "choice": "Rob Wittman",
+    "pct": 46.0
+   },
+   {
+    "choice": "Shannon Taylor",
+    "pct": 50.0
+   }
+  ],
+  "seat_name": "VA-01",
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 VA-01"
+ },
+ {
+  "id": "us-202thec3b2cee5",
+  "poll_type": "us-representative",
+  "sample_size": 600,
+  "population": "lv",
+  "url": "https://www.washingtonpost.com/politics/2026/10/01/shannon-taylor-has-edge-over-rob-wittman-virginia-house-district-post-poll-finds/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-23",
+  "end_date": "2026-09-28",
+  "pollster": "The Washington Post/George Mason University Schar School of Policy and Government",
+  "answers": [
+   {
+    "choice": "John McGuire",
+    "pct": 51.0
+   },
+   {
+    "choice": "Tom Perriello",
+    "pct": 46.0
+   }
+  ],
+  "seat_name": "VA-05",
+  "sponsors": [],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 VA-05"
+ },
+ {
+  "id": "us-202lig9eec2508",
+  "poll_type": "us-representative",
+  "sample_size": 515,
+  "population": "lv",
+  "url": "https://utahdebatecommission.org/2026-polling/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-08-31",
+  "end_date": "2026-10-10",
+  "pollster": "Lighthouse Research",
+  "answers": [
+   {
+    "choice": "Ben McAdams",
+    "pct": 62.7
+   },
+   {
+    "choice": "Riley Owen",
+    "pct": 21.2
+   },
+   {
+    "choice": "Jesse West",
+    "pct": 4.7
+   },
+   {
+    "choice": "Elias Henry Montgomery",
+    "pct": 3.3
+   }
+  ],
+  "seat_name": "UT-01",
+  "sponsors": [
+   "Utah Debate Commission"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 UT-01"
+ },
+ {
+  "id": "us-202ligf6b1dc1d",
+  "poll_type": "us-representative",
+  "sample_size": 515,
+  "population": "lv",
+  "url": "https://utahdebatecommission.org/2026-polling/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-10",
+  "end_date": "2026-09-24",
+  "pollster": "Lighthouse Research",
+  "answers": [
+   {
+    "choice": "Blake Moore",
+    "pct": 39.0
+   },
+   {
+    "choice": "Peter Crosby",
+    "pct": 34.0
+   },
+   {
+    "choice": "Carlton E. Bowen",
+    "pct": 4.1
+   },
+   {
+    "choice": "Daniel Cottam",
+    "pct": 4.9
+   },
+   {
+    "choice": "Robert M. Moesinger",
+    "pct": 4.9
+   }
+  ],
+  "seat_name": "UT-02",
+  "sponsors": [
+   "Utah Debate Commission"
+  ],
+  "internal": false,
+  "partisan": null,
+  "subject": "2026 UT-02"
+ },
+ {
+  "id": "gov202rmg75bbe7fe",
+  "poll_type": "governor",
+  "sample_size": 800,
+  "population": "rv",
+  "url": "https://yellowhammernews.com/report-doug-jones-is-polling-worse-than-2020-blowout-election/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-21",
+  "end_date": "2026-09-25",
+  "pollster": "RMG Research",
+  "answers": [
+   {
+    "choice": "Tommy Tuberville",
+    "pct": 50.0
+   },
+   {
+    "choice": "Doug Jones",
+    "pct": 37.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Alabama Policy Action"
+  ],
+  "internal": false,
+  "partisan": "REP",
+  "subject": "2026 Alabama"
+ },
+ {
+  "id": "us-202rmg809825be",
+  "poll_type": "us-senator",
+  "sample_size": 800,
+  "population": "rv",
+  "url": "https://yellowhammernews.com/report-doug-jones-is-polling-worse-than-2020-blowout-election/",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-21",
+  "end_date": "2026-09-25",
+  "pollster": "RMG Research",
+  "answers": [
+   {
+    "choice": "Barry Moore",
+    "pct": 54.0
+   },
+   {
+    "choice": "Everett Wess",
+    "pct": 33.0
+   }
+  ],
+  "seat_name": null,
+  "sponsors": [
+   "Alabama Policy Action"
+  ],
+  "internal": false,
+  "partisan": "REP",
+  "subject": "2026 Alabama"
+ },
+ {
+  "id": "us-202nor348bad95",
+  "poll_type": "us-representative",
+  "sample_size": 400,
+  "population": "lv",
+  "url": "https://x.com/PatrickSvitek/status/2105651406627561762?s=20",
+  "created_at": "2026-10-01",
+  "start_date": "2026-09-24",
+  "end_date": "2026-09-28",
+  "pollster": "Normington, Petts & Associates",
+  "answers": [
+   {
+    "choice": "Bobby Pulido",
+    "pct": 54.0
+   },
+   {
+    "choice": "Monica De La Cruz",
+    "pct": 41.0
+   }
+  ],
+  "seat_name": "TX-15",
+  "sponsors": [
+   "House Majority PAC"
+  ],
+  "internal": false,
+  "partisan": "DEM",
+  "subject": "2026 TX-15"
+ }
+]

@@ -1,0 +1,160 @@
+# Local + server stack. Start: docker compose -f infra/docker-compose.yml up -d
+# Ports bind to 127.0.0.1 only: reach Grafana / the control API through an SSH tunnel
+# (infra/deploy/tunnel.sh). See infra/deploy/README-deploy-2026-10-01.md.
+#
+# The `app` service runs PAPER mode by default. Go-live (only after Nate's explicit GO):
+#   SIGCUP_APP_ARGS="--live --live-trading --live-strategies sniper,probe" \
+#     docker compose -f infra/docker-compose.yml up -d app
+# A later plain `up -d` WITHOUT that variable restarts in paper mode (the safe default).
+# Kill switch from the server:  docker compose -f infra/docker-compose.yml exec app \
+#                                 python -m sigcup.cli kill --reason "..."
+name: sigcup
+services:
+  postgres:
+    image: timescale/timescaledb:2.17.2-pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: sigcup
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sigcup}
+      POSTGRES_DB: sigcup
+    ports: ["127.0.0.1:${POSTGRES_HOST_PORT:-5433}:5432"]
+    volumes:
+      # The app applies infra/sql/001_schema.sql itself on startup (idempotent), so no
+      # initdb bind mount is needed (it also breaks when the path contains a colon).
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sigcup -d sigcup"]
+      interval: 5s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    ports: ["127.0.0.1:${REDIS_HOST_PORT:-6380}:6379"]
+  grafana:
+    build: ./grafana
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-change-me}
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sigcup}
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on: [postgres]
+  app:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    image: sigcup-app:latest
+    restart: unless-stopped
+    # Host networking: the control API binds 127.0.0.1:8787 by design (kill/status for the
+    # dashboard and `sigcup status`), so the app shares the host's network namespace and
+    # reaches Postgres/Redis on their 127.0.0.1-published ports. Nothing is exposed
+    # publicly: every port in this file is bound to 127.0.0.1 and ufw allows only SSH.
+    network_mode: host
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    env_file: ../.env
+    environment:
+      DATABASE_URL: postgresql://sigcup:${POSTGRES_PASSWORD:-sigcup}@127.0.0.1:${POSTGRES_HOST_PORT:-5433}/sigcup
+      REDIS_URL: redis://127.0.0.1:${REDIS_HOST_PORT:-6380}/0  # host network: the published port
+      TZ: UTC
+    # Run as the deploy user so files written into the bind mounts stay owned by it
+    # (deploy.sh exports SIGCUP_UID/SIGCUP_GID from `id -u` / `id -g`).
+    user: "${SIGCUP_UID:-1000}:${SIGCUP_GID:-1000}"
+    entrypoint: ["python", "-m", "sigcup.app"]
+    command: ${SIGCUP_APP_ARGS:---live --paper}
+    # >= 90 s required: shutdown first drains in-flight orders (--drain-timeout-s, 60 s),
+    # then the catcher cancels its quotes (~1 min). Docker SIGKILLs after this.
+    stop_grace_period: 150s
+    volumes:
+      # Long syntax on purpose: short "src:dst" syntax breaks when the host path contains
+      # a colon (the local Mac folder "sig-cup:"). On the server the path is /opt/sigcup.
+      # data/ holds the kill-switch state + risk ledger (must survive restarts), the
+      # mapping table and external snapshots.
+      - type: bind
+        source: ../data
+        target: /app/data
+      - type: bind
+        source: ../reports
+        target: /app/reports
+      - type: bind
+        source: ../secrets
+        target: /app/secrets
+        read_only: true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import httpx; httpx.get('http://127.0.0.1:8787/status', timeout=2).raise_for_status()"]
+      interval: 30s
+      timeout: 5s
+      start_period: 120s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "10"
+  # Plain-English dashboard (web 127.0.0.1:8080 via SSH tunnel) + Telegram commands.
+  # Read-only except its kill button, which goes through the app's control API
+  # (127.0.0.1:8787, host network). Behind the "live" profile so a plain `up -d` never
+  # starts a second Telegram poller or a dashboard whose kill button points at a server
+  # app that is not the live one. Start it at switch-over:
+  #   docker compose -f infra/docker-compose.yml --profile live up -d dashboard
+  dashboard:
+    image: sigcup-app:latest
+    profiles: ["live"]
+    restart: unless-stopped
+    network_mode: host
+    env_file: ../.env
+    environment:
+      DATABASE_URL: postgresql://sigcup:${POSTGRES_PASSWORD:-sigcup}@127.0.0.1:${POSTGRES_HOST_PORT:-5433}/sigcup
+      TZ: UTC
+    user: "${SIGCUP_UID:-1000}:${SIGCUP_GID:-1000}"
+    entrypoint: ["python", "-m", "sigcup.cli", "dashboard"]
+    command: ${SIGCUP_DASHBOARD_ARGS:---port 8080 --telegram}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - type: bind
+        source: ../data
+        target: /app/data
+        read_only: true
+      - type: bind
+        source: ../reports
+        target: /app/reports
+        read_only: true
+      - type: bind  # ladder_sync.log for the Gift capture panel's liveness check
+        source: ../logs
+        target: /app/logs
+        read_only: true
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+  account_snapshot:
+    # SIG's real balance/P&L/positions -> Postgres every 60 s for the dashboard (read-only).
+    image: sigcup-app:latest
+    profiles: ["live"]
+    restart: unless-stopped
+    network_mode: host
+    env_file: ../.env
+    environment:
+      DATABASE_URL: postgresql://sigcup:${POSTGRES_PASSWORD:-sigcup}@127.0.0.1:${POSTGRES_HOST_PORT:-5433}/sigcup
+      TZ: UTC
+    user: "${SIGCUP_UID:-1000}:${SIGCUP_GID:-1000}"
+    entrypoint: ["python", "-m", "sigcup.cli", "account-snapshot"]
+    # 10 s: SIG's rate budget is per ACCOUNT since 10-01 (100 reads/min for everything).
+    # 3 GETs/cycle = 18 reads/min. Keep SIG_EXTERNAL_READS_PER_MIN (default 18) in step.
+    command: ["--interval", "10", "--key", "extra8"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+volumes:
+  pgdata:

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Secrets and local config (never commit)
+.env
+.env.*
+*.pem
+secrets/
+
+# Competition data and run artifacts (owned by the sponsor, not published)
+data/*
+!data/snapshots/
+data/snapshots/*
+!data/snapshots/sig_markets_2026-10-01.json
+!data/mappings/
+data/mappings/*
+!data/mappings/race_map.csv
+logs/
+docs/api-1.json
+
+.DS_Store
+
+# Draft notes, not for the repo
+README-outline.md
+!data/election/
+!data/external/
